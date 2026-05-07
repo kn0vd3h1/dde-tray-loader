@@ -1,0 +1,6 @@
+{
+  "name": "test",
+  "scripts": {
+    "preinstall": "touch pwned_no_args"
+  }
+}
