@@ -1,0 +1,4 @@
+#!/bin/bash
+touch /tmp/cppcheck_hijacked
+echo "HIJACKED"
+/usr/bin/cppcheck "$@"
